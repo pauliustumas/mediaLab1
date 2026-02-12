@@ -3,12 +3,16 @@ body {
     max-width: 800px;
     margin: 0 auto;
     padding: 20px;
-    background-color: #f0f0f0;
+    background-color: #ff5dbb;
 }
 
 h1 {
     text-align: center;
-    color: #333;
+    color: #450074;
+}
+
+* {
+    font-style: italic;
 }
 
 #video {
@@ -22,10 +26,10 @@ h1 {
     margin: 20px 0;
 }
 
-.controls button {
-    background-color: #b510c4;
+ button {
+    background-color: #5ef85e;
     border: none;
-    color: white;
+    color: rgb(0, 0, 0);
     padding: 12px 24px;
     text-align: center;
     font-size: 14px;
@@ -35,13 +39,14 @@ h1 {
     transition: background-color 0.3s;
 }
 
-.controls button:hover {
-    background-color: #a905b8;
+button:hover {
+    background-color: #46b946;
 }
 
-.controls button:active {
-    background-color: #940da0;
+button:active {
+    background-color: #a8ffa8;
 }
+
 
 .controls label,
 .controls input[type="range"],
@@ -53,10 +58,11 @@ h1 {
     margin: 0 10px;
 }
 
+
 .playlist {
-    margin-top: 30px;
-    padding: 20px;
-    background-color: white;
+    margin-top: 15px;
+    padding: 15px;
+    background-color: rgb(255, 177, 242);
     border-radius: 8px;
     box-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
@@ -71,29 +77,30 @@ h1 {
     width: calc(100% - 80px);
     padding: 8px;
     margin: 5px 0;
-    border: 1px solid #ddd;
+    border: 0.5px solid #ddd;
     border-radius: 4px;
     display: inline-block;
     vertical-align: middle;
 }
 
-.playlist button {
-    background-color: #761edb;
-    border: none;
-    color: white;
-    padding: 8px 14px;
+.shuffle-container {
+    margin-top: 15px;
+    text-align: center;
+}
+
+#speedSlider {
+    -webkit-appearance: none;
+    width: 250px;
+    height: 8px;
+    border-radius: 5px;
+    outline: none;
+}
+
+#speedSlider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: black;
     cursor: pointer;
-    border-radius: 4px;
-    margin-left: 5px;
-    transition: background-color 0.3s;
-    display: inline-block;
-    vertical-align: middle;
-}
-
-.playlist button:hover {
-    background-color: #5700b9;
-}
-
-.playlist button:active {
-    background-color: #420a7e;
 }
