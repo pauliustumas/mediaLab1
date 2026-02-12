@@ -1,7 +1,22 @@
 var player = videojs('video');
 
+function updateSpeedSliderColor() {
+  var slider = document.getElementById("speedSlider");
+  if (!slider) return;
+
+  var min = parseFloat(slider.min);
+  var max = parseFloat(slider.max);
+  var val = parseFloat(slider.value);
+
+  var percent = ((val - min) / (max - min)) * 100;
+
+  slider.style.background =
+    "linear-gradient(to right, #c4ffc4 0%, #c4ffc4 " + percent + "%, #fdabd4 " + percent + "%, #fdabd4 100%)";
+}
+
 window.addEventListener('DOMContentLoaded', function() {
   loadURL2();
+  updateSpeedSliderColor();
 });
 
 function playVideo() {
@@ -67,6 +82,7 @@ function toggleMute() {
 }
 
 function changeSpeed(speed) {
-  player.playbackRate(speed);
+  player.playbackRate(parseFloat(speed));
   document.getElementById('speedValue').textContent = speed;
+  updateSpeedSliderColor();
 }
